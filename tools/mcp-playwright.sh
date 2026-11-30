@@ -27,7 +27,7 @@ set -euo pipefail
 
 # The pinned server. Moving this can ask for a new browser build, so run
 # `npx playwright install chromium` afterwards. See AGENTS.md.
-version=0.0.79
+version=0.0.86
 
 # Where node puts npx when it is not on PATH. Newest first within each
 # manager, because these hold every version ever installed.
