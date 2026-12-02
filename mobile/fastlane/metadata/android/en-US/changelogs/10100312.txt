@@ -1,0 +1,1 @@
+Updates a library used by the legacy Android build.
