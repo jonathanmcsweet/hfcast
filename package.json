@@ -1,6 +1,6 @@
 {
   "name": "hfcast-workspace",
-  "version": "0.48.2",
+  "version": "0.48.3",
   "private": true,
   "description": "Tooling shared by the HFcast app and its prediction server",
   "license": "Apache-2.0",
@@ -22,6 +22,6 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.5.14",
-    "dprint": "^0.57.4"
+    "dprint": "^0.66.0"
   }
 }
